@@ -1,25 +1,25 @@
 ﻿source,date,t1,t2,mx,mn,event,sugg
-source3,2026-11-27,06:00,07:00,3595,3575,Asia session; rebound attempt,WAIT
-source3,2026-11-27,07:00,08:00,3605,3580,Rebound continues; monitor resistance,BUY only on pullback
-source3,2026-11-27,08:00,09:00,3615,3590,Asia buying; avoid chasing,WAIT
-source3,2026-11-27,09:00,10:00,3625,3595,Momentum improves,BUY on confirmed higher low
-source3,2026-11-27,10:00,11:00,3635,3605,Short-term rebound,WAIT
-source3,2026-11-27,11:00,12:00,3645,3615,Approaching intraday resistance,SELL only on rejection
-source3,2026-11-27,12:00,13:00,3655,3625,Rebound extension,WAIT
-source3,2026-11-27,13:00,14:00,3665,3635,Current-session rally; price near 3652,No chasing BUY
-source3,2026-11-27,14:00,15:00,3670,3635,Resistance test,BUY if holds above 3660; otherwise WAIT
-source3,2026-11-27,15:00,16:00,3675,3630,Thin holiday liquidity,WAIT
-source3,2026-11-27,16:00,17:00,3670,3625,Possible profit-taking,SELL only on M5 reversal
-source3,2026-11-27,17:00,18:00,3665,3620,Consolidation likely,WAIT
-source3,2026-11-27,18:00,19:00,3665,3615,US trade/inventory data window later,WAIT
-source3,2026-11-27,19:00,20:00,3670,3610,Thin liquidity; headline sensitivity,WAIT
-source3,2026-11-27,20:00,21:00,3675,3605,US advance trade/inventory releases around 20:30 Thai,WAIT; trade after reaction
-source3,2026-11-27,21:00,22:00,3670,3600,Data reaction; reduced liquidity,BUY only if holds 3650; otherwise WAIT
-source3,2026-11-27,22:00,23:00,3665,3595,US session shortens,WAIT
-source3,2026-11-27,23:00,00:00,3660,3590,Potential range trading,SELL on failed rebound
-source3,2026-11-28,00:00,01:00,3655,3585,Holiday-thin trade,WAIT
-source3,2026-11-28,01:00,02:00,3650,3580,US early close approaching,WAIT
-source3,2026-11-28,02:00,03:00,3650,3575,US cash market early close; liquidity may thin,Avoid new positions
-source3,2026-11-28,03:00,04:00,3645,3575,Low-liquidity consolidation,WAIT
-source3,2026-11-28,04:00,05:00,3640,3570,Possible drift/pullback,SELL only on confirmed breakdown
-source3,2026-11-28,05:00,06:00,3640,3565,End-of-session range estimate,WAIT
+source3,2026-12-02,06:00,07:00,3590,3570,Asia session; weak short-term structure,SELL on rebound
+source3,2026-12-02,07:00,08:00,3588,3568,Below nearby resistance; downside bias,WAIT
+source3,2026-12-02,08:00,09:00,3585,3565,Selling pressure persists,SELL if rebound fails
+source3,2026-12-02,09:00,10:00,3582,3565,Current area near 3576; monitor support,WAIT
+source3,2026-12-02,10:00,11:00,3585,3560,Possible technical bounce,BUY only on M5 higher low
+source3,2026-12-02,11:00,12:00,3590,3558,Resistance test likely,SELL on rejection
+source3,2026-12-02,12:00,13:00,3590,3555,Range/down bias,WAIT
+source3,2026-12-02,13:00,14:00,3595,3555,Watch 3590-3600 resistance,SELL if rejected
+source3,2026-12-02,14:00,15:00,3595,3550,Weak trend unless reclaim 3600,WAIT
+source3,2026-12-02,15:00,16:00,3600,3550,Potential rebound attempt,BUY only if holds 3590
+source3,2026-12-02,16:00,17:00,3595,3548,Downside risk remains,SELL on failed rebound
+source3,2026-12-02,17:00,18:00,3590,3545,Consolidation / weak,WAIT
+source3,2026-12-02,18:00,19:00,3595,3545,Pre-US data positioning,WAIT
+source3,2026-12-02,19:00,20:00,3600,3540,Liquidity may increase ahead of ADP,WAIT
+source3,2026-12-02,20:00,21:00,3610,3535,ADP at 20:15 Thai; volatile reaction possible,WAIT for post-release direction
+source3,2026-12-02,21:00,22:00,3610,3530,Labor Market Tightness Index at 21:00 Thai,WAIT; avoid first spike
+source3,2026-12-02,22:00,23:00,3605,3530,Data digestion; USD/yields direction matters,SELL if below 3570 after retest
+source3,2026-12-02,23:00,00:00,3600,3525,Bearish unless reclaim 3590,SELL on rally
+source3,2026-12-03,00:00,01:00,3595,3525,Late US session; volatility may fade,WAIT
+source3,2026-12-03,01:00,02:00,3590,3520,Range with downside bias,WAIT
+source3,2026-12-03,02:00,03:00,3590,3520,Thin liquidity risk,Avoid chasing
+source3,2026-12-03,03:00,04:00,3585,3515,Support test possible,SELL only on confirmed breakdown
+source3,2026-12-03,04:00,05:00,3585,3515,Possible stabilization,WAIT
+source3,2026-12-03,05:00,06:00,3580,3510,Overnight close estimate,WAIT
